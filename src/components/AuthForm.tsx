@@ -52,7 +52,7 @@ export default function AuthForm({ type }: { type: FormType }) {
 
     if (type === "sign-up") {
       try {
-        await registerUser(values.email, values.name || "", values.password);
+        await registerUser(values.name || "", values.email, values.password);
         const res = await signIn("credentials", {
           email: values.email,
           password: values.password,
