@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "sign-in": "Увійти",
+    "sign-out": "Вийти",
+    "sign-up": "Зареєструватися"
+  },
+  "AuthForm": {
+    "sign-in": "Увійти",
+    "sign-up": "Зареєструватися",
+    "name": "Ім'я",
+    "placeholderName": "Введіть ваше ім'я",
+    "email": "Електронна пошта",
+    "placeholderEmail": "Введіть вашу електронну пошту",
+    "password": "Пароль",
+    "placeholderPassword": "Введіть ваш пароль",
+    "have": "Вже маєте акаунт?",
+    "haven't": "Ще немає акаунту?"
+  },
+    "Logout": {
+    "logout": "Вийти"
+  },
+  "LocaleSwitcher": {
+    "switchLocale": "{locale, select, uk {Українська} en {Англійська} other {Невідома}}"
+  },
+  "Home": {
+    "title": "Головна",
+    "loggedIn": "Увійшли як {username}",
+    "loggedOut": "Ви вийшли з системи.",
+    "dashboard": "Панель керування"
+  },
+  "Dashboard": {
+    "title": "Панель керування"
+  },
+  "Sidebar": {
+    "welcome": "Вітаємо,",
+    "products": "Продукти",
+    "profile": "Профіль"
+  },
+  "Products": {
+    "title": "Ваші продукти"
+  },
+  "Profile": {
+    "title": "Профіль",
+    "name": "Ім'я:",
+    "email": "Електронна пошта:"
+  },
+  "ProductsList": {
+    "price": "Ціна",
+    "notFound": "Товарів не знайдено"
+  }
+}

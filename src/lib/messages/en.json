@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "sign-in": "Sign in",
+    "sign-out": "Sign out",
+    "sign-up": "Sign up"
+  },
+  "AuthForm": {
+    "sign-in": "Sign in",
+    "sign-up": "Sign up",
+    "name": "Name",
+    "placeholderName": "Enter your name",
+    "email": "Email",
+    "placeholderEmail": "Enter your email",
+    "password": "Password",
+    "placeholderPassword": "Enter your password",
+    "have": "Already have an account?",
+    "haven't": "Don't have an account?"
+  },
+  "Logout": {
+    "logout": "Logout"
+  },
+    "LocaleSwitcher": {
+    "switchLocale": "{locale, select, uk {Ukraine} en {English} other {Unknown}}"
+  },
+  "Home": {
+    "title": "Home",
+    "loggedIn": "Logged in as {username}",
+    "loggedOut": "You are logged out.",
+    "dashboard": "Dashboard"
+  },
+  "Dashboard":{
+    "title": "Dashboard"
+  },
+  "Sidebar": {
+    "welcome": "Hello,",
+    "products":"Products",
+    "profile": "Profile"
+  },
+  "Products": {
+    "title": "Your Products"
+  },
+  "Profile": {
+    "title": "Profile",
+    "name":"Name:",
+    "email": "Email:"
+  },
+  "ProductsList": {
+    "price": "Price",
+    "notFound": "No products found."
+  }
+}
